@@ -1,0 +1,113 @@
+FrenteEspanolFivePD/
+├── index.html
+└── estilos.css
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frente EspañolFivePD</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Frente EspañolFivePD</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#ciudades">Ciudades</a></li>
+        <li><a href="#acceso">Acceso</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Bienvenido</h2>
+    <p>Frente EspañolFivePD es un servidor de rol policial basado en las ciudades de Madrid y Valencia, enfocado en la experiencia FivePD para jugadores hispanohablantes.</p>
+  </section>
+
+  <section id="ciudades">
+    <h2>Nuestras Ciudades</h2>
+    <div class="ciudad">
+      <h3>Madrid</h3>
+      <p>Patrulla en la capital española con una variedad de situaciones urbanas realistas.</p>
+    </div>
+    <div class="ciudad">
+      <h3>Valencia</h3>
+      <p>Explora la costa levantina con escenarios únicos y patrullas dinámicas.</p>
+    </div>
+  </section>
+
+  <section id="acceso">
+    <h2>Únete al Servidor</h2>
+    <p>Para unirte a Frente EspañolFivePD:</p>
+    <ul>
+      <li><a href="#">Enlace a Discord</a></li>
+      <li><a href="#">Descarga del Mod</a></li>
+      <li><a href="#">Guía de instalación</a></li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tienes preguntas? Escríbenos por Discord o mediante nuestro formulario (próximamente).</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Frente EspañolFivePD – Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 2rem;
+  background-color: white;
+  margin: 1rem auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.ciudad {
+  margin-bottom: 1.5rem;
+}
+
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
